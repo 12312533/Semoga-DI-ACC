@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semangat Sayang! ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div id="overlay">
+        <div class="overlay-content">
+            <h2>Ada pesan buat Bebeee...</h2>
+            <button onclick="startWeb()">Buka Pesan ❤️</button>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="bahlil.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="heart-container"></div>
+
+    <section class="hero">
+        <h1 id="hero-title">MORNING HONEY, SEMANGAT UNTUK HARI INI SEMOGA DI ACC AAAAMIIIINNNN  I LOVE U</h1>
+        <p>SAYANGG!!! HARI INI HARUS SEMANGAT YAA. SOALNYA BAHLIL AJA SEMNGAT NOH JOGETNYA BADAH JANGAN KALAH SEMANGAT SAYANGGG!!!!!!!!!!</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/3468/3468306.png" class="ondel-mini" alt="ondel">
+    </section>
+
+    <section class="parade-section">
+        <div class="parade-container">
+            <video class="ondel-video" autoplay loop muted playsinline src="Untitled design.mp4"></video>
+            <img src="IMG_9874-removebg-preview.png" class="main-photo" alt="Syakira">
+            <video class="ondel-video" autoplay loop muted playsinline src="Untitled design.mp4"></video>
+        </div>
+    </section>
+
+    <section class="memory-section">
+        <div class="polaroid"><img src="CAKEP BANGET.jpg" alt="Memory"></div>
+        <div class="typing-text" id="typing-box"></div>
+    </section>
+
+    <section class="invite-section">
+        <h2>Movie Date Malam Ini?</h2>
+        <p class="hint-text" id="hint-text"></p>
+        <div class="btn-group">
+            <button class="btn btn-yes" onclick="acceptDate()">MAU ❤️</button>
+            <button class="btn btn-no" id="btn-no" onmouseover="moveButton()" onclick="moveButton()">TIDAK 😤</button>
+        </div>
+    </section>
+
+    <section class="surprise-section">
+        <button class="glow-box" onclick="loveSurprise()">HEHE I LOVE U</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
